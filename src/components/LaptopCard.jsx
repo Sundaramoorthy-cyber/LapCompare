@@ -1,4 +1,5 @@
 import { formatINR, formatStorage } from '../utils/scoring.js';
+import { PerformanceMeter } from './PerformanceMeter.jsx';
 
 export function LaptopCard({
   laptop,
@@ -67,6 +68,8 @@ export function LaptopCard({
         <h3 className="card-title">{laptop.name}</h3>
         <p className="card-price tabular-nums">{formatINR(laptop.price)}</p>
       </div>
+
+      <PerformanceMeter rating={laptop.performanceRating} />
 
       <dl className="spec-list">
         <div className="spec-row">

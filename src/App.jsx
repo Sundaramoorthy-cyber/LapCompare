@@ -19,6 +19,7 @@ import { VerdictCard } from './components/VerdictCard.jsx';
 import { FilterBar } from './components/FilterBar.jsx';
 import { LaptopCatalog } from './components/LaptopCatalog.jsx';
 import { HeadToHeadForm } from './components/HeadToHeadForm.jsx';
+import { LinkLookup } from './components/LinkLookup.jsx';
 import { CompareTray } from './components/CompareTray.jsx';
 import { ComparisonView } from './components/ComparisonView.jsx';
 import { SavedPanel } from './components/SavedPanel.jsx';
@@ -274,6 +275,14 @@ export function App() {
         </div>
 
         <HeadToHeadForm laptops={scoredLaptops} onComparePair={handleComparePair} />
+
+        <LinkLookup
+          laptops={scoredLaptops}
+          compareIds={compareIds}
+          wishlistIds={wishlistIds}
+          onToggleCompare={handleToggleCompare}
+          onToggleWishlist={handleToggleWishlist}
+        />
 
         {(showComparison || comparedLaptops.length >= 2) && (
           <ComparisonView
