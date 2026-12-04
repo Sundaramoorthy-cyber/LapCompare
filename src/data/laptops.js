@@ -2,6 +2,7 @@
 export const laptops = [
   {
     id: 'acer-aspire-lite-15',
+    image: './images/laptops/acer-aspire-lite-15.webp',
     name: 'Acer Aspire Lite 15',
     brand: 'Acer',
     price: 36990,
@@ -19,6 +20,7 @@ export const laptops = [
   },
   {
     id: 'lenovo-ideapad-slim-3',
+    image: './images/laptops/lenovo-ideapad-slim-3.webp',
     name: 'Lenovo IdeaPad Slim 3',
     brand: 'Lenovo',
     price: 49990,
@@ -36,6 +38,7 @@ export const laptops = [
   },
   {
     id: 'asus-vivobook-16x',
+    image: './images/laptops/asus-vivobook-16x.webp',
     name: 'ASUS Vivobook 16X',
     brand: 'ASUS',
     price: 58990,
@@ -53,6 +56,7 @@ export const laptops = [
   },
   {
     id: 'hp-pavilion-aero-13',
+    image: './images/laptops/hp-pavilion-aero-13.webp',
     name: 'HP Pavilion Aero 13',
     brand: 'HP',
     price: 69990,
@@ -70,6 +74,7 @@ export const laptops = [
   },
   {
     id: 'lenovo-loq-rtx4050',
+    image: './images/laptops/lenovo-loq-rtx4050.webp',
     name: 'Lenovo LOQ 15 Gaming',
     brand: 'Lenovo',
     price: 78990,
@@ -87,6 +92,7 @@ export const laptops = [
   },
   {
     id: 'apple-macbook-air-m2',
+    image: './images/laptops/apple-macbook-air-m2.webp',
     name: 'Apple MacBook Air M2',
     brand: 'Apple',
     price: 89900,
@@ -104,6 +110,7 @@ export const laptops = [
   },
   {
     id: 'dell-inspiron-14-plus',
+    image: './images/laptops/dell-inspiron-14-plus.webp',
     name: 'Dell Inspiron 14 Plus',
     brand: 'Dell',
     price: 94990,
@@ -121,6 +128,7 @@ export const laptops = [
   },
   {
     id: 'asus-zenbook-14-oled',
+    image: './images/laptops/asus-zenbook-14-oled.webp',
     name: 'ASUS Zenbook 14 OLED',
     brand: 'ASUS',
     price: 99990,
@@ -138,6 +146,7 @@ export const laptops = [
   },
   {
     id: 'hp-omen-16-rtx4060',
+    image: './images/laptops/hp-omen-16-rtx4060.webp',
     name: 'HP Omen 16',
     brand: 'HP',
     price: 114990,
@@ -155,6 +164,7 @@ export const laptops = [
   },
   {
     id: 'lenovo-thinkpad-x1-carbon',
+    image: './images/laptops/lenovo-thinkpad-x1-carbon.webp',
     name: 'Lenovo ThinkPad X1 Carbon G11',
     brand: 'Lenovo',
     price: 139990,
@@ -172,6 +182,7 @@ export const laptops = [
   },
   {
     id: 'apple-macbook-pro-14-m3pro',
+    image: './images/laptops/apple-macbook-pro-14-m3pro.webp',
     name: 'Apple MacBook Pro 14 M3 Pro',
     brand: 'Apple',
     price: 169900,
@@ -189,6 +200,7 @@ export const laptops = [
   },
   {
     id: 'asus-rog-zephyrus-g16',
+    image: './images/laptops/asus-rog-zephyrus-g16.webp',
     name: 'ASUS ROG Zephyrus G16',
     brand: 'ASUS',
     price: 189990,

@@ -745,3 +745,32 @@ input[type='range'] {
   border-top: 1px solid var(--border);
   background-color: var(--bg-surface);
 }
+
+/* Local Laptop Thumbnails */
+.laptop-thumb {
+  width: 96px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background-color: var(--bg-elevated);
+  display: block;
+}
+
+.laptop-thumb.is-compact {
+  width: 64px;
+  height: 40px;
+}
+
+.laptop-thumb-fallback {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--ink-secondary);
+}
+
+.lookup-result-identity {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}

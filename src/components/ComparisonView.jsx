@@ -1,4 +1,5 @@
 import { formatINR, formatStorage } from '../utils/scoring.js';
+import { LaptopImage } from './LaptopImage.jsx';
 import { RadarChart } from './RadarChart.jsx';
 
 const COMPARISON_ROWS = [
@@ -151,6 +152,7 @@ export function ComparisonView({ laptops, onRemove, onClose }) {
                 {laptops.map((laptop) => (
                   <th key={laptop.id} scope="col">
                     <div className="col-head">
+                      <LaptopImage laptop={laptop} compact />
                       <span>{laptop.name}</span>
                       <button
                         type="button"

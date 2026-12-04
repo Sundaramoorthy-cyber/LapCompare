@@ -1,4 +1,5 @@
 import { formatINR, formatStorage } from '../utils/scoring.js';
+import { LaptopImage } from './LaptopImage.jsx';
 import { PerformanceMeter } from './PerformanceMeter.jsx';
 
 export function LaptopCard({
@@ -12,31 +13,8 @@ export function LaptopCard({
   return (
     <article className={`laptop-card ${isCompared ? 'is-compared' : ''}`}>
       <div className="card-top">
-        <div className="card-illustration" aria-hidden="true">
-          <svg viewBox="0 0 120 72" width="88" height="52" fill="none">
-            <rect
-              x="16"
-              y="8"
-              width="88"
-              height="50"
-              rx="4"
-              stroke="currentColor"
-              strokeWidth="2.5"
-              fill="var(--bg-elevated)"
-            />
-            <rect
-              x="22"
-              y="14"
-              width="76"
-              height="38"
-              rx="2"
-              fill="var(--accent-soft)"
-            />
-            <path
-              d="M6 60h108l-6 6H12l-6-6z"
-              fill="var(--border-strong)"
-            />
-          </svg>
+        <div className="card-illustration">
+          <LaptopImage laptop={laptop} />
         </div>
 
         <div className="card-scores">

@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { matchLaptopFromLink } from '../utils/linkLookup.js';
 import { formatINR, formatStorage } from '../utils/scoring.js';
+import { LaptopImage } from './LaptopImage.jsx';
 
 const SAMPLE_URL =
   'https://www.amazon.in/ASUS-Zenbook-14-OLED-Intel-Core-Ultra-7/dp/B0SAMPLE14';
@@ -95,13 +96,16 @@ export function LinkLookup({
       {matchedLaptop && (
         <div className="lookup-result" aria-live="polite">
           <div className="lookup-result-top">
-            <div>
-              <span className="verdict-badge">Matched from link text</span>
-              <h3>{matchedLaptop.name}</h3>
-              <p className="lookup-sub">
-                {matchedLaptop.brand} · <strong className="tabular-nums">{formatINR(matchedLaptop.price)}</strong> ·{' '}
-                <span className="tabular-nums">{matchedLaptop.matchScore}% profile match</span>
-              </p>
+            <div className="lookup-result-identity">
+              <LaptopImage laptop={matchedLaptop} compact />
+              <div>
+                <span className="verdict-badge">Matched from link text</span>
+                <h3>{matchedLaptop.name}</h3>
+                <p className="lookup-sub">
+                  {matchedLaptop.brand} · <strong className="tabular-nums">{formatINR(matchedLaptop.price)}</strong> ·{' '}
+                  <span className="tabular-nums">{matchedLaptop.matchScore}% profile match</span>
+                </p>
+              </div>
             </div>
             <div className="lookup-result-actions">
               <button
