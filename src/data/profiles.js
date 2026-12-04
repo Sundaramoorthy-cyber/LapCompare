@@ -1,0 +1,116 @@
+export const SPEC_KEYS = [
+  'price',
+  'cpu',
+  'gpu',
+  'ram',
+  'storage',
+  'battery',
+  'weight',
+  'rating',
+];
+
+export const SPEC_LABELS = {
+  price: 'Budget Value',
+  cpu: 'Processor (CPU)',
+  gpu: 'Graphics (GPU)',
+  ram: 'Memory (RAM)',
+  storage: 'Storage (SSD)',
+  battery: 'Battery Life',
+  weight: 'Portability',
+  rating: 'User Rating',
+};
+
+export const PROFILES = [
+  {
+    id: 'gamer',
+    label: 'Gamer',
+    tagline: 'High frame rates, dedicated GPU, fast cooling',
+    weights: {
+      price: 1,
+      cpu: 3,
+      gpu: 5,
+      ram: 3,
+      storage: 2,
+      battery: 1,
+      weight: 1,
+      rating: 2,
+    },
+  },
+  {
+    id: 'student',
+    label: 'Student',
+    tagline: 'Affordable, dependable battery, easy to carry',
+    weights: {
+      price: 5,
+      cpu: 2,
+      gpu: 1,
+      ram: 2,
+      storage: 2,
+      battery: 4,
+      weight: 3,
+      rating: 2,
+    },
+  },
+  {
+    id: 'coder',
+    label: 'Coder',
+    tagline: 'Fast builds, plenty of RAM, crisp display',
+    weights: {
+      price: 2,
+      cpu: 5,
+      gpu: 1,
+      ram: 5,
+      storage: 3,
+      battery: 3,
+      weight: 2,
+      rating: 2,
+    },
+  },
+  {
+    id: 'business',
+    label: 'Business professional',
+    tagline: 'All-day battery, light chassis, top reliability',
+    weights: {
+      price: 1,
+      cpu: 3,
+      gpu: 1,
+      ram: 3,
+      storage: 2,
+      battery: 5,
+      weight: 4,
+      rating: 4,
+    },
+  },
+  {
+    id: 'creator',
+    label: 'Creator',
+    tagline: 'Video & 3D rendering power, fast SSD, strong GPU',
+    weights: {
+      price: 1,
+      cpu: 4,
+      gpu: 5,
+      ram: 4,
+      storage: 4,
+      battery: 2,
+      weight: 1,
+      rating: 2,
+    },
+  },
+  {
+    id: 'traveller',
+    label: 'Traveller',
+    tagline: 'Featherweight build and marathon battery life',
+    weights: {
+      price: 2,
+      cpu: 2,
+      gpu: 1,
+      ram: 2,
+      storage: 2,
+      battery: 5,
+      weight: 5,
+      rating: 2,
+    },
+  },
+];
+
+export const DEFAULT_PROFILE_ID = 'student';
