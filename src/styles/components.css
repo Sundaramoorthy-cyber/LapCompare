@@ -616,3 +616,132 @@ input[type='range'] {
   font-weight: 600;
   color: var(--ink-primary);
 }
+
+/* Automated Laptop Help Chat Assistant */
+.chat-widget {
+  position: fixed;
+  right: var(--space-4);
+  bottom: var(--space-4);
+  z-index: 55;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: var(--space-2);
+  max-width: calc(100vw - 2rem);
+}
+
+.chat-widget.has-tray {
+  bottom: 5rem;
+}
+
+.chat-launcher {
+  box-shadow: var(--shadow-bar);
+  border-radius: 999px;
+  padding-inline: 1.1rem;
+}
+
+.chat-panel {
+  width: min(390px, calc(100vw - 2rem));
+  max-height: min(520px, 72vh);
+  background-color: var(--bg-surface);
+  border: 1.5px solid var(--accent);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-bar);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.chat-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-4);
+  border-bottom: 1px solid var(--border);
+  background-color: var(--bg-elevated);
+}
+
+.chat-title {
+  font-size: var(--text-base);
+}
+
+.chat-subtitle {
+  font-size: var(--text-xs);
+  color: var(--ink-secondary);
+}
+
+.chat-messages {
+  flex: 1;
+  overflow-y: auto;
+  padding: var(--space-3) var(--space-4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.chat-bubble {
+  max-width: 90%;
+  padding: 0.65rem 0.85rem;
+  border-radius: var(--radius-md);
+  font-size: var(--text-sm);
+  line-height: 1.45;
+}
+
+.chat-bubble.is-bot {
+  align-self: flex-start;
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border);
+  color: var(--ink-primary);
+}
+
+.chat-bubble.is-user {
+  align-self: flex-end;
+  background-color: var(--accent);
+  color: var(--accent-ink);
+}
+
+.chat-rec-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.5rem;
+}
+
+.chat-rec-btn {
+  min-height: 36px;
+  padding: 0.3rem 0.65rem;
+  font-size: var(--text-xs);
+}
+
+.chat-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  padding: 0.5rem var(--space-4);
+  border-top: 1px solid var(--border);
+  background-color: var(--bg-elevated);
+}
+
+.chat-chip {
+  min-height: 32px;
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background-color: var(--bg-surface);
+  color: var(--ink-secondary);
+  font-size: var(--text-xs);
+}
+
+.chat-chip:hover {
+  border-color: var(--accent);
+  color: var(--ink-primary);
+}
+
+.chat-input-row {
+  display: flex;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-4);
+  border-top: 1px solid var(--border);
+  background-color: var(--bg-surface);
+}

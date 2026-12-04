@@ -23,6 +23,7 @@ import { LinkLookup } from './components/LinkLookup.jsx';
 import { CompareTray } from './components/CompareTray.jsx';
 import { ComparisonView } from './components/ComparisonView.jsx';
 import { SavedPanel } from './components/SavedPanel.jsx';
+import { ChatAssistant } from './components/ChatAssistant.jsx';
 import { Footer } from './components/Footer.jsx';
 
 function getInitialTheme() {
@@ -315,6 +316,14 @@ export function App() {
         onToggleWishlist={handleToggleWishlist}
         onAddCompare={handleToggleCompare}
         onLoadRecent={handleComparePair}
+      />
+
+      <ChatAssistant
+        laptops={scoredLaptops}
+        activeProfile={activeProfile}
+        compareIds={compareIds}
+        onToggleCompare={handleToggleCompare}
+        hasTray={comparedLaptops.length > 0}
       />
     </div>
   );

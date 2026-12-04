@@ -11,6 +11,7 @@ A fast, client-side laptop recommendation and comparison web app built with **Vi
 - **Head-to-Head & Compare Tray**: Compare up to 3 laptops side by side with green/coral row highlights, relative bars, weighted match score, value-for-money score (points per ₹10,000), and an inline SVG radar chart.
 - **SVG Performance Meters**: Every laptop card includes an inline SVG performance meter (`1–10`) alongside its profile match score.
 - **Amazon / Flipkart Link Lookup**: Paste an Amazon or Flipkart product link to match its URL text against the 12-laptop catalog and inspect its specs (no external network requests or scraping).
+- **Automated Laptop Help Assistant**: Local, rule-based chat assistant that answers plain-English questions about budgets, use cases, specs, and model comparisons using only `src/data/laptops.js` and `src/utils/scoring.js`.
 - **Wishlist, Recent & Shareable URLs**: Saved in `localStorage` (with `try/catch`) and encoded in the URL hash (`#p=...&c=...`) so any comparison link can be shared and restored.
 - **Light & Dark Theme**: Follows `prefers-color-scheme` by default with a manual toggle.
 
