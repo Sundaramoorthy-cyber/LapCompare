@@ -143,7 +143,7 @@ export function answerLaptopQuestion(question, laptops, activeProfile) {
     if (withinBudget.length === 0) {
       const cheapest = [...laptops].sort((a, b) => a.price - b.price)[0];
       return {
-        text: `No laptops in our 12-laptop catalog are under ${formatINR(budget)}. The most affordable option is ${cheapest.name} at ${formatINR(cheapest.price)}.`,
+        text: `No laptops in our 36-laptop catalog are under ${formatINR(budget)}. The most affordable option is ${cheapest.name} at ${formatINR(cheapest.price)}.`,
         recommendedIds: [cheapest.id],
       };
     }
@@ -216,7 +216,7 @@ export function answerLaptopQuestion(question, laptops, activeProfile) {
 
   // 7. Helpful fallback
   return {
-    text: 'I answer using our 12-laptop catalog and built-in scoring rules. Try asking about a budget (like "under ₹70,000"), a use case ("best for coding" or "gaming"), battery life, weight, or a specific model name.',
+    text: 'I answer using our 36-laptop catalog and built-in scoring rules. Try asking about a budget (like "under ₹70,000"), a use case ("best for coding" or "gaming"), battery life, weight, or a specific model name.',
     recommendedIds: [],
   };
 }

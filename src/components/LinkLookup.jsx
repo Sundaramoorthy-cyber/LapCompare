@@ -41,7 +41,7 @@ export function LinkLookup({
       <div className="lookup-header">
         <h2 id="lookup-heading">Amazon / Flipkart Link Lookup</h2>
         <p>
-          Paste an Amazon or Flipkart product URL to match it against our 12-laptop catalog. Links are matched from the URL text only — nothing is fetched or opened.
+          Paste an Amazon or Flipkart product URL to match it against our 36-laptop catalog. Links are matched from the URL text only — nothing is fetched or opened.
         </p>
       </div>
 

@@ -14,7 +14,7 @@ export function ChatAssistant({
     {
       id: 'welcome',
       sender: 'bot',
-      text: 'Hi! I am an automated assistant that answers from our local 12-laptop catalog using built-in rules (no AI API or internet required). Ask me anything in plain English!',
+      text: 'Hi! I am an automated assistant that answers from our local 36-laptop catalog using built-in rules (no AI API or internet required). Ask me anything in plain English!',
       recommendedIds: [],
     },
   ]);
