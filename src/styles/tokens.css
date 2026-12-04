@@ -1,0 +1,97 @@
+/* Design tokens: instrument-panel spec-sheet aesthetic */
+:root {
+  --font-heading: 'Bricolage Grotesque', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-body: 'IBM Plex Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Fluid type scale */
+  --text-xs: clamp(0.75rem, 0.15vw + 0.72rem, 0.8125rem);
+  --text-sm: clamp(0.84rem, 0.2vw + 0.8rem, 0.9375rem);
+  --text-base: clamp(0.9375rem, 0.25vw + 0.88rem, 1.0625rem);
+  --text-lg: clamp(1.0625rem, 0.5vw + 0.95rem, 1.25rem);
+  --text-xl: clamp(1.25rem, 1vw + 1rem, 1.625rem);
+  --text-hero: clamp(1.75rem, 2.8vw + 1.05rem, 2.65rem);
+
+  /* Fluid spacing */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: clamp(1.25rem, 1.5vw + 0.9rem, 1.75rem);
+  --space-6: clamp(1.5rem, 2.5vw + 1rem, 2.5rem);
+
+  /* Radii & layout */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --tap-min: 44px;
+  --container-max: 1280px;
+
+  /* Motion */
+  --ease-ui: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --dur-fast: 150ms;
+  --dur-med: 240ms;
+
+  /* Light theme (cool slate + deep navy ink + signal blue) */
+  --bg-page: #f1f5f9;
+  --bg-surface: #ffffff;
+  --bg-subtle: #e2e8f0;
+  --bg-elevated: #f8fafc;
+  --ink-primary: #0f172a;
+  --ink-secondary: #475569;
+  --ink-muted: #64748b;
+  --border: #cbd5e1;
+  --border-strong: #94a3b8;
+
+  --accent: #0369a1;
+  --accent-hover: #075985;
+  --accent-soft: #e0f2fe;
+  --accent-ink: #ffffff;
+
+  --winner-bg: #dcfce7;
+  --winner-ink: #166534;
+  --winner-border: #86efac;
+
+  --weaker-bg: #fee2e2;
+  --weaker-ink: #991b1b;
+  --weaker-border: #fca5a5;
+
+  --focus-ring: #0284c7;
+  --shadow-subtle: 0 1px 2px rgba(15, 23, 42, 0.06);
+  --shadow-bar: 0 -4px 16px rgba(15, 23, 42, 0.08);
+}
+
+[data-theme='dark'] {
+  --bg-page: #0b1220;
+  --bg-surface: #131d31;
+  --bg-subtle: #1e293b;
+  --bg-elevated: #172338;
+  --ink-primary: #f1f5f9;
+  --ink-secondary: #cbd5e1;
+  --ink-muted: #94a3b8;
+  --border: #293548;
+  --border-strong: #475569;
+
+  --accent: #38bdf8;
+  --accent-hover: #7dd3fc;
+  --accent-soft: #0c4a6e;
+  --accent-ink: #082f49;
+
+  --winner-bg: #052e16;
+  --winner-ink: #86efac;
+  --winner-border: #166534;
+
+  --weaker-bg: #450a0a;
+  --weaker-ink: #fca5a5;
+  --weaker-border: #991b1b;
+
+  --focus-ring: #7dd3fc;
+  --shadow-subtle: 0 1px 3px rgba(0, 0, 0, 0.35);
+  --shadow-bar: 0 -4px 20px rgba(0, 0, 0, 0.45);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast: 0ms;
+    --dur-med: 0ms;
+  }
+}
