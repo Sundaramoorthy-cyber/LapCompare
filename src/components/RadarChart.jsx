@@ -7,7 +7,7 @@ const AXES = [
   { key: 'price', label: 'Budget Value' },
 ];
 
-const SERIES_COLORS = ['#0369a1', '#16a34a', '#d97706'];
+const SERIES_COLORS = ['#0f766e', '#0284c7', '#d97706'];
 
 function polarToCartesian(cx, cy, radius, angleRad) {
   return {

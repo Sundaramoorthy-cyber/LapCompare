@@ -58,8 +58,8 @@
 }
 
 .icon-btn.is-wishlisted {
-  color: #dc2626;
-  border-color: #fca5a5;
+  color: var(--weaker-ink);
+  border-color: var(--weaker-border);
   background-color: var(--weaker-bg);
 }
 
@@ -95,7 +95,7 @@
 
 .profile-card.is-selected {
   border-color: var(--accent);
-  background-color: var(--accent-soft);
+  background: linear-gradient(135deg, var(--accent-soft), var(--bg-elevated));
 }
 
 .profile-icon {
@@ -349,7 +349,7 @@ input[type='range'] {
   position: fixed;
   inset: 0;
   z-index: 60;
-  background-color: rgba(15, 23, 42, 0.55);
+  background-color: rgba(11, 41, 46, 0.55);
   display: flex;
   align-items: flex-end;
 }
